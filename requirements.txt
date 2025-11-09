@@ -1,0 +1,24 @@
+# AI自动选品工具 - Python依赖包
+
+# 浏览器自动化
+playwright==1.40.0
+
+# 数据处理
+pandas==2.1.4
+openpyxl==3.1.2
+
+# 环境变量管理
+python-dotenv==1.0.0
+
+# 日志记录
+loguru==0.7.2
+
+# HTTP请求（备用）
+requests==2.31.0
+
+# 验证码识别（可选）
+# ddddocr==1.4.11  # 如果需要OCR识别验证码，取消注释
+
+# 其他工具
+python-dateutil==2.8.2
+
